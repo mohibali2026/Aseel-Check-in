@@ -162,14 +162,14 @@ export function DashboardClient({ user, schedule, todayCheckIn: initial, checkIn
 
             {buttonState === 'no_schedule' && (
               <div className="text-center space-y-1.5 mt-2">
-                <p className="text-[17px] font-semibold text-[var(--text-primary)]">You're not set up yet</p>
-                <p className="text-sm text-[var(--text-tertiary)]">Your admin hasn't assigned a schedule to you. Reach out to get that sorted.</p>
+                <p className="text-[17px] font-semibold text-[var(--text-primary)]">You&apos;re not set up yet</p>
+                <p className="text-sm text-[var(--text-tertiary)]">Your admin hasn&apos;t assigned a schedule to you. Reach out to get that sorted.</p>
               </div>
             )}
 
             {buttonState === 'not_today' && (
               <div className="text-center space-y-1.5 mt-2">
-                <p className="text-[17px] font-semibold text-[var(--text-primary)]">You're off today</p>
+                <p className="text-[17px] font-semibold text-[var(--text-primary)]">You&apos;re off today</p>
                 <p className="text-sm text-[var(--text-tertiary)]">No check-in needed — enjoy your day.</p>
               </div>
             )}
@@ -198,7 +198,7 @@ export function DashboardClient({ user, schedule, todayCheckIn: initial, checkIn
 
             {buttonState === 'checked_in' && todayCheckIn && (
               <div className="text-center space-y-2 mt-2">
-                <p className="text-[17px] font-semibold text-[var(--text-primary)]">You're checked in for today</p>
+                <p className="text-[17px] font-semibold text-[var(--text-primary)]">You&apos;re checked in for today</p>
                 <div className="flex items-center justify-center gap-2 text-sm text-[var(--text-tertiary)]">
                   <span>Marked in at {format(parseISO(todayCheckIn.checked_in_at), 'h:mm a')}</span>
                   <span>·</span>
